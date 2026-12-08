@@ -40,6 +40,8 @@ defmodule Gate.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
+      {:ash, "3.40.0"},
+      {:ash_postgres, "2.16.0"},
       {:phoenix, "~> 1.8.9"},
       {:phoenix_ecto, "~> 4.5"},
       {:ecto_sql, "~> 3.13"},

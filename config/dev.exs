@@ -2,9 +2,9 @@ import Config
 
 # Configure your database
 config :gate, Gate.Repo,
-  username: "postgres",
-  password: "postgres",
-  hostname: "localhost",
+  username: "gate",
+  socket_dir: Path.expand("~/.local/share/gate/postgres/socket"),
+  port: 55433,
   database: "gate_dev",
   stacktrace: true,
   show_sensitive_data_on_connection_error: true,
