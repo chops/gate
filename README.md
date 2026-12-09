@@ -1,5 +1,12 @@
 # Gate
 
+## Development shell
+
+From the repository root, run `nix develop` to use Gate's pinned Elixir 1.20.4,
+OTP 29, and PostgreSQL 18 tools. If you use direnv, run `direnv allow` once to
+load that shell automatically when you enter the project. Check the versions with
+`elixir --version` and `postgres --version`. The shell does not start PostgreSQL.
+
 To start your Phoenix server:
 
 * Run `mix setup` to install and setup dependencies
