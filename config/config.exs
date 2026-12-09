@@ -9,7 +9,10 @@ import Config
 
 config :gate,
   ecto_repos: [Gate.Repo],
+  ash_domains: [Gate.Runs],
   generators: [timestamp_type: :utc_datetime]
+
+config :ash, default_string_length_count: :codepoints
 
 # Configure the endpoint
 config :gate, GateWeb.Endpoint,
